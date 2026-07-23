@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button onclick="confirmthis()">Confirm</button>
+    <button onclick="Alertthis('Kalvi')">Alert</button>
+    <button onclick="Promtpthis()">Prompt</button>
+    <script>
+        function confirmthis() {
+            var x = confirm("Are you want to exit");
+            if (x) {
+                window.close();
+            }
+
+
+        }
+        function Alertthis(name) {
+            alert("Welcome to " + name);
+        }
+        function Promtpthis() {
+            var a =parseFloat (prompt("Enter the a"));
+            var b = parseFloat (prompt("Enter the b"));
+            c = a / b;
+            document.write("Answer is " + c);
+        }
+
+    </script>
+</body>
+
+</html>

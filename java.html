@@ -1,0 +1,68 @@
+<body>
+
+
+    <pre id="output"></pre>
+
+    <script>
+        let output = "";
+
+        // ==========================
+        // Square
+        // ==========================
+        let side = 5;
+        let squareArea = side * side;
+        let squarePerimeter = 4 * side;
+
+        output += "===== Square =====\n";
+        output += "Side = " + side + "\n";
+        output += "Area = " + squareArea + "\n";
+        output += "Perimeter = " + squarePerimeter + "\n\n";
+
+        
+        // Rectangle
+    
+        let length = 10;
+        let width = 5;
+        let rectangleArea = length * width;
+        let rectanglePerimeter = 2 * (length + width);
+
+        output += "===== Rectangle =====\n";
+        output += "Length = " + length + "\n";
+        output += "Width = " + width + "\n";
+        output += "Area = " + rectangleArea + "\n";
+        output += "Perimeter = " + rectanglePerimeter + "\n\n";
+
+        // ==========================
+        // Triangle
+        // ==========================
+        let base = 8;
+        let height = 6;
+        let side1 = 5;
+        let side2 = 6;
+        let side3 = 7;
+
+        let triangleArea = 0.5 * base * height;
+        let trianglePerimeter = side1 + side2 + side3;
+
+        output += "===== Triangle =====\n";
+        output += "Base = " + base + "\n";
+        output += "Height = " + height + "\n";
+        output += "Area = " + triangleArea + "\n";
+        output += "Perimeter = " + trianglePerimeter + "\n\n";
+
+        // ==========================
+        // Circle
+        // ==========================
+        let radius = 7;
+        let circleArea = Math.PI * radius * radius;
+        let circleCircumference = 2 * Math.PI * radius;
+
+        output += "===== Circle =====\n";
+        output += "Radius = " + radius + "\n";
+        output += "Area = " + circleArea.toFixed(2) + "\n";
+        output += "Circumference = " + circleCircumference.toFixed(2);
+
+        document.getElementById("output").textContent = output;
+    </script>
+
+</body>

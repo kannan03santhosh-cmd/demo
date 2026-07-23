@@ -1,0 +1,36 @@
+<html>
+
+<body>
+
+    <button onclick="calculateGrade()">Check Grade</button>
+
+    <p id="result"></p>
+
+    <script>
+        function calculateGrade() {
+            let marks = Number(prompt("Enter your marks:"));
+            let grade;
+
+            if (marks >= 80 && marks <= 100) {
+                grade = "A";
+            } else if (marks >= 60 && marks <= 80) {
+                grade = "B";
+            } else if (marks >= 55 && marks <= 60) {
+                grade = "C";
+            } else if (marks >= 45 && marks <= 50) {
+                grade = "D";
+            } else if (marks < 35 && marks >= 40) {
+                grade = "Fail";
+            } else {
+                grade = "Invalid marks";
+            }
+
+            document.getElementById("result").innerHTML =
+                "Marks: " + marks + "<br>" +
+                "Grade: " + grade;
+        }
+    </script>
+
+</body>
+
+</html>

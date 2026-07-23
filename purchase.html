@@ -1,0 +1,22 @@
+<html>
+
+<body>
+
+    <script>
+        function discount(amount) {
+            if (amount >= 5000) {
+                return amount - (amount * 20 / 100);
+            } else if (amount >= 3000) {
+                return amount - (amount * 10 / 100);
+            } else {
+                return amount;
+            }
+        }
+
+        let purchaseAmount = 10000;
+        document.write(discount(purchaseAmount));
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Odd and Even</title>
+</head>
+
+<body>
+
+    <script>
+        /*
+                var odd = 0;
+                var even = 0;
+        
+                for (var i = 1; i <= 10; i++) {
+                    if (i % 2 == 0) {
+                        even++;
+                    }
+                    else {
+                        odd++;
+                    }
+                }
+        
+                document.write("Even Numbers = " + even + "<br>");
+                document.write("Odd Numbers = " + odd + "<br><hr>");
+        
+                let count = 0;
+                for (let i = 1; i <= 100; i++) {
+                    if (i % 5 == 0 && i % 7 == 0) {
+                        document.write(i + "<br>");
+                        count++;
+                    }
+                }
+                document.write("<br>Total Count = " + count + "<br><hr>");
+        
+                a = 5;
+                for (i = 1; i <= 10; i++) {
+                    document.write(i, "x", a, "=", i * a, "<br><br>");
+                } 
+        a = [10, 20, 30, 40, 50]
+        b = [90, 80, 60, 40, 10]
+        for (i = 0; i < 5; i++) {
+            document.write(a[i] + b[i], "<br>");
+        }
+
+
+
+
+        c = "welcome"
+
+        for (i = 0; i < 7; i++) {
+            document.write(c[i]);
+        }
+
+
+        x = new Array();
+        x[0] = 10;
+        x[1] = 20;
+
+        for (i = 0; i < 2; i++) {
+            document.write(x[i]);
+        }
+*/
+        var x = [12, 43, 17, 12, 98, 23, 13];
+
+        var evenCount = 0;
+        var oddCount = 0;
+
+        document.write("<b>Even Numbers:</b><br>");
+
+        for (var i = 0; i < 7; i++) {
+            if (x[i] % 2 == 0) {
+                document.write(x[i] + "<br>");
+                evenCount++;
+            }
+        }
+
+        document.write("<br><b>Odd Numbers:</b><br>");
+
+        for (var i = 0; i < 7; i++) {
+            if (x[i] % 2 != 0) {
+                document.write(x[i] + "<br>");
+                oddCount++;
+            }
+        }
+
+        document.write("<br>Total Even Numbers = " + evenCount);
+        document.write("<br>Total Odd Numbers = " + oddCount);
+    
+
+    </script>
+
+</body>
+
+</html>
+
+
+
+
+
+</script>
+</body>
+
+</html>

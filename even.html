@@ -1,0 +1,29 @@
+<html>
+
+<body>
+
+    <button onclick="countNumbers()">Count Odd and Even</button>
+
+    <p id="result"></p>
+
+    <script>
+        function countNumbers() {
+            let odd = 0;
+            let even = 0;
+
+            for (let i = 1; i <= 23; i++) {
+                if (i % 2 == 0)
+                    even++;
+                else
+                    odd++;
+            }
+
+            document.getElementById("result").innerHTML =
+                "Even Numbers = " + even + "<br>" +
+                "Odd Numbers = " + odd;
+        }
+    </script>
+
+</body>
+
+</html>

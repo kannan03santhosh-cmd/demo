@@ -1,0 +1,22 @@
+<html>
+
+<head>
+    <title>DISCOUNT%</title>
+</head>
+
+<body>
+    <script>
+        let amount = Number(prompt("Enter purchase amount:"));
+
+        if (amount > 5000) {
+            let discount = confirm("Apply 10% discount?");
+
+            if (discount) {
+                amount = amount - (amount * 10 / 100);
+            }
+        }
+
+        alert("Final Amount = ₹" + amount);
+    </script>
+</body> 1   
+</html>

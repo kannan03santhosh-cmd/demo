@@ -1,0 +1,475 @@
+<html>
+
+<head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #050505;
+            color: white;
+        }
+
+        /* HERO */
+
+        .hero {
+
+            height: 100vh;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            background: linear-gradient(135deg, #00111d, #081421, #000);
+
+        }
+
+        .hero-content {
+
+            width: 85%;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            background: #0d1520;
+
+            padding: 50px;
+
+            border-radius: 20px;
+
+            box-shadow: 0 0 40px rgba(0, 150, 255, .15);
+
+        }
+
+        .left img {
+
+            width: 260px;
+
+            border-radius: 20px;
+
+        }
+
+        .right {
+
+            margin-left: 50px;
+
+        }
+
+        .right h1 {
+
+            font-family: Anton, sans-serif;
+
+            font-size: 90px;
+
+            letter-spacing: 2px;
+
+        }
+
+        .right span {
+
+            font-size: 45px;
+
+            color: #9fc9ff;
+
+        }
+
+        .right p {
+
+            margin: 20px 0;
+
+            color: #bfbfbf;
+
+            letter-spacing: 3px;
+
+        }
+
+        nav a {
+
+            color: white;
+
+            text-decoration: none;
+
+            display: block;
+
+            margin: 10px 0;
+
+            transition: .3s;
+
+        }
+
+        nav a:hover {
+
+            color: #00aaff;
+
+            padding-left: 10px;
+
+        }
+
+        /* ABOUT */
+
+        #about {
+
+            padding: 100px 10%;
+
+        }
+
+        .container {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 60px;
+
+
+
+
+
+
+
+        }
+
+        .image img {
+
+            width: 300px;
+
+            border-radius: 15px;
+
+        }
+
+        .text h2 {
+
+            font-family: Anton;
+
+            font-size: 50px;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .text p {
+
+            line-height: 1.8;
+
+            color: #ccc;
+
+        }
+
+        .skills {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            margin-top: 25px;
+
+            gap: 15px;
+
+        }
+
+        .skills span {
+
+            background: #132030;
+
+            padding: 12px 20px;
+
+            border-radius: 30px;
+
+        }
+
+        /* PROJECTS */
+
+        #projects {
+
+            padding: 100px 10%;
+
+        }
+
+        #projects h2 {
+
+            font-family: Anton;
+
+            font-size: 50px;
+
+            margin-bottom: 40px;
+
+            text-align: center;
+
+        }
+
+        .gallery {
+
+            display: grid;
+
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+            gap: 20px;
+
+        }
+
+        .gallery img {
+
+            width: 100%;
+
+            height: 220px;
+
+            object-fit: cover;
+
+            border-radius: 15px;
+
+            transition: .4s;
+
+        }
+
+        .gallery img:hover {
+
+            transform: scale(1.05);
+
+        }
+
+        /* CONTACT */
+
+        #contact {
+
+            padding: 100px 10%;
+
+        }
+
+        .contact {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            background: #081421;
+
+            padding: 50px;
+
+            border-radius: 20px;
+
+        }
+
+        .profile {
+
+            width: 180px;
+
+            height: 180px;
+
+            border-radius: 50%;
+
+            object-fit: cover;
+
+            margin-bottom: 20px;
+
+        }
+
+        .contact h1 {
+
+            font-family: Anton;
+
+            font-size: 90px;
+
+        }
+
+        .contact h3 {
+
+            font-size: 60px;
+
+            color: #7bb8ff;
+
+        }
+
+        /* Responsive */
+        @media(max-width:900px) {
+
+            .hero-content {
+
+                flex-direction: column;
+
+                text-align: center;
+
+            }
+
+            .right {
+
+                margin: 30px 0;
+
+            }
+
+            .right h1 {
+
+                font-size: 55px;
+
+            }
+
+            .container {
+
+                flex-direction: column;
+
+            }
+
+            .contact {
+
+                flex-direction: column;
+
+                gap: 40px;
+
+                text-align: center;
+
+            }
+
+            .contact h1 {
+
+                font-size: 60px;
+
+            }
+
+        }
+    </style>
+    <title>Portfolio 2025</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="left">
+                <img src="c:\Users\santhosh kannan\Desktop\WhatsApp Image 2026-06-30 at 4.03.06 PM.jpeg">
+            </div>
+
+            <div class="right">
+
+                <h1>PORTFOLIO <span>2026</span></h1>
+
+                <p>FULL STACK DEVELOPER</p>
+
+                <nav>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <div class="container">
+            <div class="image">
+                <img src="c:\Users\santhosh kannan\Desktop\WhatsApp Image 2026-06-30 at 4.16.32 PM.jpeg">
+            </div>
+
+            <div class="text">
+
+                <h2>ABOUT ME</h2>
+
+                <p>
+                    Hi, I'm S. Santhosh Kannan.
+                    I am a Full Stack Developer passionate about building modern, scalable, and user-friendly web
+                    applications.
+                </p><br><br>
+                <h1>EDUCATIONAL QUALIFICATION:</h1>
+                <P>Bachelor of commerce (computer Application) NMS.SVN.COLLEGE 20223-2026</P>
+                <P>Percentage=75.5%</P><br><br>
+                <h1>LANGUAGE KNOW:</h1>
+                <P>Tamil</P>
+                <p>English</p><br>
+
+                <h3>Software Skills</h3>
+                <div class="skills">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>Express</span>
+                    <span>MySQL</span>
+                    <span> GitHub</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <h2>RECAP PROJECT 2026</h2>
+
+        <div class="gallery">
+
+            <img src=https://tse4.mm.bing.net/th/id/OIP.4dQkxLm-cAndV-9OfVjjQwHaE8?pid=Api&P=0&h=180>
+            <img src=https://tse4.mm.bing.net/th/id/OIP.DxNBSjGwKYkE-p6mDkxgTgHaEK?pid=Api&P=0&h=180>
+            <img src=https://tse2.mm.bing.net/th/id/OIP.blCOjl_ppXpoyDgvpDm2qwHaHa?pid=Api&P=0&h=180>
+            <img src=https://tse1.mm.bing.net/th/id/OIP.K-4RqDC6zFrpAG31ayDDOgHaHa?pid=Api&P=0&h=180>
+            <img src=https://tse1.mm.bing.net/th/id/OIP.0cHpAHUCBC0abwtXl47xzQHaEi?pid=Api&P=0&h=180>
+            <img src=https://tse4.mm.bing.net/th/id/OIP.urLHYMYPFxkcs6AC4Io9vwHaHa?pid=Api&P=0&h=180>
+            <img src=https://tse2.mm.bing.net/th/id/OIP.fqZ9-PPqcG_cm0k3JfoINQHaEK?pid=Api&P=0&h=180>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <div class="contact">
+
+            <div>
+
+                <img class="profile"
+                    src="c:\Users\santhosh kannan\Desktop\WhatsApp Image 2026-06-30 at 4.17.08 PM.jpeg">
+
+                <h2>Contact Me</h2><br><br><br>
+
+                <p>Instagram : @razy_santhosh.0452</p>
+                <p>contact : 8778621940</p>
+                <p>WhatsApp: 9360049722</p>
+
+            </div>
+
+            <div>
+
+                <h1>THANK YOU</h1>
+
+                <h3>2026</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+<html>
+
+<head>
+    <style>
+        #box {
+            border: 1px solid black;
+            width: 300px;
+            height: 200px;
+            background-color: aquamarine;
+            text-align: center;
+            padding: 50px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="box">
+        <input type="text" id="x"> <br> <br>
+        <button onclick="calc()">calculate Discount</button> <br>
+        <p>Discount Amount</p>
+        <p id="y"></p>
+        <p>Final Amoutn</p>
+        <p id="z"></p>
+    </div>
+    <script>
+
+        function calc() {
+            var purchaseAmount = parseInt(document.getElementById("x").value);
+            if (purchaseAmount >= 5000) {
+                x = purchaseAmount * (20 / 100)
+                y = purchaseAmount - x;
+                document.getElementById("y").innerHTML = x;
+                document.getElementById("z").innerHTML = y;
+
+            } else if (purchaseAmount >= 3000) {
+                x = purchaseAmount * (10 / 100)
+                y = purchaseAmount - x;
+                document.getElementById("y").innerHTML = x;
+                document.getElementById("z").innerHTML = y;
+
+
+            } else {
+                document.getElementById("y").innerHTML = 0;
+                document.getElementById("z").innerHTML = purchaseAmount;
+            }
+
+        }
+
+
+    </script>
+</body>
+
+</html>

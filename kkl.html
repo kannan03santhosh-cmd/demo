@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Area and Perimeter</title>
+</head>
+<body>
+
+<pre id="output"></pre>
+
+<script>
+let output = "";
+
+// Square
+let side = 5;
+output += "Square\n";
+output += "Area = " + (side * side) + "\n";
+output += "Perimeter = " + (4 * side) + "\n\n";
+
+// Rectangle
+let length = 10;
+let width = 5;
+output += "Rectangle\n";
+output += "Area = " + (length * width) + "\n";
+output += "Perimeter = " + (2 * (length + width)) + "\n\n";
+
+// Triangle
+let base = 8;
+let height = 6;
+let side1 = 5;
+let side2 = 6;
+let side3 = 7;
+output += "Triangle\n";
+output += "Area = " + ((base * height) / 2) + "\n";
+output += "Perimeter = " + (side1 + side2 + side3) + "\n\n";
+
+// Circle
+let radius = 7;
+output += "Circle\n";
+output += "Area = " + (3.14 * radius * radius).toFixed(2) + "\n";
+output += "Circumference = " + (2 * 3.14 * radius).toFixed(2);
+
+document.getElementById("output").textContent = output;
+</script>
+
+</body>
+</html>

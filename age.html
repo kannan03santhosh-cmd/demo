@@ -1,0 +1,22 @@
+<html>
+<body>
+
+<input type="number" id="age" placeholder="Enter your age">
+<button onclick="checkAge()">Check</button>
+
+<p id="result"></p>
+
+<script>
+function checkAge() {
+    let age = document.getElementById("age").value;
+
+    if (age >= 18) {
+        document.getElementById("result").innerHTML = "Eligible to vote";
+    } else {
+        document.getElementById("result").innerHTML = "Not eligible to vote";
+    }
+}
+</script>
+
+</body>
+</html>

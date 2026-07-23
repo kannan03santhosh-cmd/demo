@@ -1,0 +1,58 @@
+<html>
+
+<head>
+    <title>Largest of Three Numbers</title>
+</head>
+
+<body>
+
+    <script>
+        var num1 = 70;
+        var num2 = 60;
+        var num3 = 85
+
+        var largestnumber;
+
+        document.write("<b>LARGEST NUMBER:</b><br>");
+
+        if (num1 >= num2 && num1 >= num3) {
+            largestnumber = num1;
+        }
+        else if (num2 >= num1 && num2 >= num3) {
+            largestnumber = num2;
+        }
+        else {
+            largestnumber = num3;
+        }
+
+        document.write("Largest number is: " + largestnumber);
+    </script>
+
+</body>
+
+</html>
+
+
+
+
+<html>
+
+<body>
+
+    <p id="result"></p>
+
+    <script>
+        function largest(a, b) {
+            if (a > b) {
+                document.getElementById("result").innerHTML = "Largest number is: " + a;
+            } else {
+                document.getElementById("result").innerHTML = "Largest number is: " + b;
+            }
+        }
+    </script>
+
+    <button onclick="largest(70,60)">Find Largest</button>
+
+</body>
+
+</html>

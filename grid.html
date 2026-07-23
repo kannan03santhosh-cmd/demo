@@ -1,0 +1,362 @@
+<html>
+
+<head>
+    <title>store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 180px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url("https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1400&q=80");
+            background-size: cover;
+            background-position: center;
+            height: 550px;
+            color: white;
+        }
+
+        .overlay {
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.55);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        input,
+        textarea {
+            width: 320px;
+            max-width: 90%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: #333;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #ff9800;
+        }
+
+        button {
+            text-align: center;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        /* Cards */
+        .card {
+            margin-bottom: 25px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .card img {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        #contact {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold text-danger" href="#">StoreM4</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#shop">shop</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#blocks">blocks</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">contact</a>
+                    </li>
+
+                    <li class="nav-item ms-2">
+                        <a href="#shop" class="btn btn-danger">
+                            Shop Now
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+
+        <div class="overlay">
+
+            <div>
+
+                <h1 class="display-4 fw-bold">
+                    Online Shopping HTML Template
+                </h1>
+
+                <h3 class="mb-3">
+                    New Arrivals Shoes
+                </h3>
+
+                <p class="mb-4">
+                    Save over 25% on our new collection.
+                </p>
+
+                <a href="#shop" class="btn btn-danger btn-lg">
+                    SHOP NOW
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Shop -->
+    <section id="shop" class="container py-5"><br><br><br><br><br><br>
+        <h2 class="text-center mb-5">New Arrivals</h2>
+
+        <div class="row g-4">
+
+            <!-- Product 1 -->
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.5I4DMv-kwjoClA42uRzjUwHaEJ?pid=Api&P=0&h=180"
+                        class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Running Shoes</h5>
+                        <h4 class="price">₹2,499</h4>
+                        <button class="btn btn-danger w-100">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.mNcR45ZaAuxavw6ptQoJdgHaEo?pid=Api&P=0&h=180"
+                        class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Sports Shoes</h5>
+                        <h4 class="price">₹3,199</h4>
+                        <button class="btn btn-danger w-100">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.F1Cbka3VMtTTxKD7RIbFbQHaHx?pid=Api&P=0&h=180"
+                        class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Casual Shoes</h5>
+                        <h4 class="price">₹1,999</h4>
+                        <button class="btn btn-danger w-100">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.j55Exsg8zKJknCGDIiERxgHaHa?pid=Api&P=0&h=180"
+                        class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Fashion Shoes</h5>
+                        <h4 class="price">₹2,899</h4>
+                        <button class="btn btn-danger w-100">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.5I4DMv-kwjoClA42uRzjUwHaEJ?pid=Api&P=0&h=180"
+                        class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Training Shoes</h5>
+                        <h4 class="price">₹2,299</h4>
+                        <button class="btn btn-danger w-100">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.mNcR45ZaAuxavw6ptQoJdgHaEo?pid=Api&P=0&h=180"
+                        class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Leather Shoes</h5>
+                        <h4 class="price">₹3,499</h4>
+                        <button class="btn btn-danger w-100">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.F1Cbka3VMtTTxKD7RIbFbQHaHx?pid=Api&P=0&h=180"
+                        class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Walking Shoes</h5>
+                        <h4 class="price">₹1,799</h4>
+                        <button class="btn btn-danger w-100">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="col-md-3">
+                <div class="card product-card">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.j55Exsg8zKJknCGDIiERxgHaHa?pid=Api&P=0&h=180"
+                        class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5>Premium Shoes</h5>
+                        <h4 class="price">₹4,199</h4>
+                        <button class="btn btn-danger w-100">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- Blocks -->
+    <section id="blocks" class="container py-5"><br><br><br><br><br><br><br>
+
+        <h2 class="text-center mb-5">
+            Blocks
+        </h2>
+
+        <div class="row">
+
+            <div class="col-md-4">
+
+                <div class="card text-center p-4">
+
+                    <h3>🛍</h3>
+
+                    <h4>New Products</h4>
+
+                    <p>Discover the latest fashion collection.</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card text-center p-4">
+
+                    <h3>⭐</h3>
+
+                    <h4>Best Sellers</h4>
+
+                    <p>Our customers' favorite products.</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card text-center p-4">
+
+                    <h3>🎁</h3>
+
+                    <h4>Special Offers</h4>
+
+                    <p>Get exciting discounts every week.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section id="contact"><br><br><br><br><br><br><br><br><br>
+        <h2>Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Enter Your Name" required>
+
+            <input type="email" placeholder="Enter Your Email" required>
+
+            <input type="Phone Number" placeholder="Phone Number" required>
+
+            <button type="submit">Send Message</button>
+        </form><br><br><br><br>
+</body>
+
+</html>

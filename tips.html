@@ -1,0 +1,19 @@
+<html>
+
+<head>
+    <title>Restaurant Bill</title>
+</head>
+
+<body>
+    <script>
+        let food = Number(prompt("Enter Food Price"));
+        let gst = Number(prompt("Enter GST %"));
+        let tip = Number(prompt("Enter Tip %"));
+
+        let total = food + (food * gst / 100) + (food * tip / 100);
+
+        alert("Total Bill = " + total);
+    </script>
+</body>
+
+</html>

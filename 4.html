@@ -1,0 +1,22 @@
+<html>
+<body>
+
+<script>
+    function largestNumber(a, b, c) {
+        if (a >= b && a >= c) {
+            return a;
+        } else if (b >= a && b >= c) {
+            return b;
+        } else {
+            return c;
+        }
+    }
+
+    var result = largestNumber(300, 200, 100);
+
+    document.write("<b>LARGEST NUMBER:</b><br>");
+    document.write("Largest number is: " + result);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<html>
+
+<body>
+
+    <script>
+        function checkLetter(char) {
+
+            lowerChar = char.toLowerCase();
+
+            if (lowerChar === 'a' ||  lowerChar == "e" || lowerChar == "i" || lowerChar == "o" || lowerChar == "u") {
+                document.write(char + " is a vowel.");
+            }
+            else if (lowerChar >= "a" && lowerChar <= "z") {
+                document.write(lowerChar + " is a consonant.");
+            }
+            else {
+                document.write(lowerChar + " is not a valid alphabet letter.");
+            }
+        }
+
+        checkLetter("");
+    </script>
+
+</body>
+
+</html>

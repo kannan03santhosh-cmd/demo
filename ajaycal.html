@@ -1,0 +1,139 @@
+<html>
+
+<head>
+    
+    <title>HDFC Loan EMI Calculator</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        #box {
+            width: 400px;
+            background: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 15px 15px 15px 15px rgb(135, 11, 217);
+        }
+
+        h2 {
+            text-align: center;
+            color: #004c8c;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 18px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input[type=range] {
+            width: 100%;
+            margin-top: 10px;
+            accent-color: blue;
+            cursor: pointer;
+        }
+
+        p {
+            text-align: right;
+            color: #666;
+            margin-top: 5px;
+            font-weight: bold;
+        }
+
+        h3 {
+            text-align: center;
+            margin-top: 30px;
+            color: #444;
+        }
+
+        #result {
+            text-align: center;
+            color: #e31837;
+            margin-top: 10px;
+            font-size: 32px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div id="box">
+
+        <h2>HDFC Loan EMI Calculator</h2>
+
+        <label>Loan Amount</label>
+        <input type="range" id="loan" min="25000" max="5000000" step="1000" value="1000000"
+            oninput="loanValue.innerHTML='₹ '+Number(this.value).toLocaleString('en-IN'); calculateEMI();">
+
+        <p id="loanValue">₹ 10,00,000</p>
+
+        <label>Loan Tenure (Years)</label>
+        <input type="range" id="years" min="1" max="7" value="5"
+            oninput="yearValue.innerHTML=this.value+' Years'; calculateEMI();">
+
+        <p id="yearValue">5 Years</p>
+
+        <label>Interest Rate (%)</label>
+        <input type="range" id="rate" min="5" max="24" step="0.01" value="9.99"
+            oninput="rateValue.innerHTML=this.value+' %'; calculateEMI();">
+
+        <p id="rateValue">10 %</p>
+
+        <h3>Monthly EMI</h3>
+        <h2 id="result">₹0</h2>
+
+    </div>
+
+    <script>
+        function calculateEMI() {
+
+            let principal = parseFloat(document.getElementById("loan").value);
+
+            let annualRate = parseFloat(document.getElementById("rate").value);
+
+            let years = parseInt(document.getElementById("years").value);
+
+            let monthlyRate = annualRate / 12 / 100;
+
+            let months = years * 12;
+
+            let emi;
+
+            if (monthlyRate === 0) {
+                emi = principal / months;
+            } else {
+                emi = principal *
+                    monthlyRate *
+                    Math.pow(1 + monthlyRate, months) /
+                    (Math.pow(1 + monthlyRate, months) - 1);
+            }
+
+            document.getElementById("result").innerHTML =
+                "₹ " + emi.toLocaleString('en-IN', {
+                    maximumFractionDigits: 0
+                });
+        }
+
+        // Calculate EMI on page load
+        calculateEMI();
+    </script>
+
+</body>
+
+</html>

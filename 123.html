@@ -1,0 +1,28 @@
+<html>
+<body>
+    <script>
+        var x = [10, 20, -17, -12, 90, -23, 13,-55];
+
+        var POSTIVEcount = 0;
+        var NEGATIVEcount = 0;
+
+        document.write("<b>POSTIVE:</b><br>");
+
+        for (var i = 0; i < 8; i++) {
+            if (x[i] >0 ) {
+                document.write(x[i] + "<br>");
+                POSTIVEcount++ ;
+            }
+        }
+
+        document.write("<b>NEGATIVE:</b><br>");
+
+        for (var i = 0; i < 8; i++) {
+            if (x[i] <0) {
+                document.write(x[i] + "<br>");
+                NEGATIVEcount++;
+            }
+        }
+    </script>
+</body>
+</html>

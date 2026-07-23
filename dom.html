@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button onclick="add(35,45)">add</button>
+
+    <button onclick="add(35,45)">add</button>
+    <button onmouseenter="santhosh(35,45)">sub</button>
+    <p onclick="add(55,75)">click</p>
+
+    <input type="text" name="z">
+    <button onclick="log()">clicl</button>
+    <p id="y"></p>
+
+    <script>
+
+        function add(a, b) {
+            document.write(a + b, "<br>");
+        }
+        function santhosh(a, b) {
+            document.write(a - b, "<br>");
+        }
+        add(35, 45);
+        add(8000, 4500);
+        santhosh(20, 40);
+
+
+        function log() {
+            let name = document.getElementById('x').value;
+            document.getElementById("y").innerHTML = "welcome" + name;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        const a = ["1", "sathish", 29, "trainer"];
+        //document.write(a[0] + "<br>");
+
+        /*
+        const person = {
+            name: "sathish",
+            age: "28",
+            user: function () {
+                return "Hello  " + this.name;
+            }
+        }
+
+        person["name"] = "santhosh";
+        //document.write(person.user())
+        */
+
+        const student = {
+            s0: { name: "ajay", age: 23 },
+            s1: { name: "madhan", age: 23 }
+        };
+       // document.write(student.s1.name);
+
+
+
+        const person = '{"name": "sathish","age": "28"}';
+        x=JSON.parse(person)
+        document.write(x.name+"  "+x.age +"<br>");
+        
+        x=JSON.stringify(x)
+        document.write(x.name)
+
+    </script>
+</body>
+
+</html>
